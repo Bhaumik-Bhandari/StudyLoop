@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudyLoop Focus</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="popup-brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>StudyLoop <small>Focus</small></span></header>
+      <section class="session-status" aria-live="polite">
+        <span class="status-dot" id="status-dot"></span>
+        <div><h1 id="status-title">Checking focus session…</h1><p id="status-copy">Site rules only run during an active StudyLoop session.</p></div>
+      </section>
+      <p id="planned-note" class="planned-note" hidden>The planned time has passed. Blocking stays on until you end the session in StudyLoop.</p>
+      <a class="open-button" id="open-session" href="http://localhost:5173/">Open StudyLoop</a>
+      <details class="site-settings">
+        <summary>Blocked and allowed sites</summary>
+        <form id="settings-form">
+          <fieldset class="app-choice-group">
+            <legend>Apps and sites to block during focus</legend>
+            <p class="permission-note">Choose a site's web version. This browser extension cannot block installed Windows or phone apps.</p>
+            <div class="app-choice-grid">
+              <label><input type="checkbox" data-block-app="instagram" /><span>Instagram</span></label>
+              <label><input type="checkbox" data-block-app="tiktok" /><span>TikTok</span></label>
+              <label><input type="checkbox" data-block-app="youtube" /><span>YouTube</span></label>
+              <label><input type="checkbox" data-block-app="reddit" /><span>Reddit</span></label>
+              <label><input type="checkbox" data-block-app="x" /><span>X</span></label>
+              <label><input type="checkbox" data-block-app="facebook" /><span>Facebook</span></label>
+              <label><input type="checkbox" data-block-app="twitch" /><span>Twitch</span></label>
+              <label><input type="checkbox" data-block-app="discord" /><span>Discord</span></label>
+              <label><input type="checkbox" data-block-app="netflix" /><span>Netflix</span></label>
+              <label><input type="checkbox" data-block-app="pinterest" /><span>Pinterest</span></label>
+            </div>
+          </fieldset>
+          <label for="blocked-sites">Additional websites to block</label>
+          <p class="permission-note">Type a supported site name such as Instagram, or enter a domain. Put one on each line. Saving asks Chrome for access only to the selected and listed sites.</p>
+          <textarea id="blocked-sites" rows="3" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="Instagram&#10;reddit.com&#10;college-portal.edu"></textarea>
+          <label class="allow-only-label"><input id="allow-only" type="checkbox" /><span>Only allow study sites during a session<small>Chrome remembers access to all websites until you revoke it. Blocking runs during screen and paper sessions.</small></span></label>
+          <label for="allowed-sites">Study sites to keep open in allow-only mode</label>
+          <p class="permission-note">Type names such as Google Docs, Google Classroom, or Wikipedia—or paste a website address. Put one on each line. Known names are matched on this device; nothing is sent to an AI service.</p>
+          <textarea id="allowed-sites" rows="3" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="Google Docs&#10;Google Classroom&#10;Moodle&#10;Wikipedia"></textarea>
+          <button class="save-button" type="submit">Save site list</button>
+          <p id="save-status" class="save-status" role="status"></p>
+        </form>
+      </details>
+      <footer>StudyLoop Focus does not save URLs or page contents.</footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

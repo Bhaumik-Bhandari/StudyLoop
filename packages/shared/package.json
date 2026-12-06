@@ -1,0 +1,15 @@
+{
+  "name": "@studyloop/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "build": "node --check src/index.js"
+  },
+  "dependencies": {
+    "zod": "^4.1.12"
+  }
+}

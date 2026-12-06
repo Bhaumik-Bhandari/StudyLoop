@@ -1,0 +1,20 @@
+{
+  "name": "@studyloop/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test src/*.test.js",
+    "build": "node --check src/index.js && node --check src/runtimeConfig.js && node --check src/accounts.js && node --check src/coach.js && node --check src/focusSessions.js && node --check src/friends.js && node --check src/friendStreaks.js && node --check src/mongoRateLimiter.js && node --check src/models.js && node --check src/sections.js && node --check src/sectionRules.js && node --check src/sectionLifecycle.js && node --check src/accountExport.js && node --check src/studyBackup.js && node --check src/securityHeaders.js && node --check src/rateLimiter.js",
+    "lint": "node --check src/index.js && node --check src/runtimeConfig.js && node --check src/accounts.js && node --check src/coach.js && node --check src/focusSessions.js && node --check src/friends.js && node --check src/friendStreaks.js && node --check src/mongoRateLimiter.js && node --check src/models.js && node --check src/sections.js && node --check src/sectionRules.js && node --check src/sectionLifecycle.js && node --check src/accountExport.js && node --check src/studyBackup.js && node --check src/securityHeaders.js && node --check src/rateLimiter.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.2",
+    "zod": "^4.1.12"
+  }
+}

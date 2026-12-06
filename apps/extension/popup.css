@@ -1,0 +1,40 @@
+:root { color-scheme: light; font-family: "Aptos", "Segoe UI", sans-serif; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; --deep: #0b3d3b; --ink: #113b39; --cream: #f5efdf; --banana: #f3d75f; --mint: #d7e3d8; --muted: #526d62; --line: #d8d8c8; }
+* { box-sizing: border-box; }
+body { width: 340px; margin: 0; background: var(--cream); color: var(--ink); }
+.popup-shell { padding: 17px 17px 13px; }
+.popup-brand { display: flex; align-items: center; gap: 9px; color: var(--deep); font-size: 14px; font-weight: 650; letter-spacing: -.03em; }
+.popup-brand small { margin-left: 4px; color: var(--muted); font-size: 10px; font-weight: 500; letter-spacing: .02em; }
+.brand-mark { position: relative; display: inline-block; width: 23px; height: 23px; border: 1px solid #c6a944; border-radius: 50%; }
+.brand-mark i { position: absolute; display: block; inset: 3px; border: 1px solid #c6a944; border-radius: 50%; }
+.brand-mark i:nth-child(2) { inset: 7px; border: 0; background: var(--banana); }
+.brand-mark i:nth-child(3) { inset: -3px 5px; transform: rotate(43deg); border-color: #c6a94480; }
+.session-status { display: flex; gap: 11px; margin-top: 19px; padding: 14px 13px; border: 1px solid var(--line); border-radius: 4px; background: #fffdf6; }
+.status-dot { width: 8px; height: 8px; flex: 0 0 8px; margin-top: 4px; border-radius: 50%; background: #8f9f90; }
+.status-dot.active { background: #5c9b79; box-shadow: 0 0 0 4px #5c9b791c; }
+.session-status h1 { margin: 0; color: var(--ink); font-family: Georgia, "Times New Roman", serif; font-size: 18px; font-weight: 400; }
+.session-status p { margin: 5px 0 0; color: var(--muted); font-size: 11px; line-height: 1.5; }
+.planned-note { margin: 9px 0 0; padding: 9px 10px; border-left: 2px solid #d88160; background: #d8816012; color: #755449; font-size: 10px; line-height: 1.5; }
+.open-button { min-height: 42px; display: flex; align-items: center; justify-content: space-between; margin-top: 11px; padding: 0 13px; border-radius: 3px; background: var(--banana); color: #243d35; font-size: 12px; font-weight: 650; text-decoration: none; }
+.open-button:hover { background: #f7df79; }
+.site-settings { margin-top: 15px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.site-settings summary { min-height: 42px; display: flex; align-items: center; color: #506d63; font-size: 11px; font-weight: 650; cursor: pointer; }
+.site-settings form { display: grid; gap: 7px; padding: 1px 0 12px; }
+.site-settings label { color: #45675b; font-size: 10px; font-weight: 600; }
+.app-choice-group { min-width: 0; margin: 0; padding: 0; border: 0; }
+.app-choice-group legend { margin-bottom: 6px; color: #45675b; font-size: 10px; font-weight: 650; }
+.app-choice-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.app-choice-grid label { display: flex; align-items: center; gap: 7px; min-height: 32px; padding: 5px 7px; border: 1px solid #d8d8c8; border-radius: 4px; background: #fffdf6; cursor: pointer; }
+.app-choice-grid label:has(input:checked) { border-color: #8caa96; background: #e6eee4; color: #214942; }
+.app-choice-grid input { width: 14px; height: 14px; flex: 0 0 14px; margin: 0; accent-color: #34685b; }
+.app-choice-grid label:focus-within { outline: 2px solid #547c70; outline-offset: 1px; }
+.site-settings .permission-note { margin: -3px 0 0; color: #526d62; font-size: 9px; line-height: 1.45; }
+.site-settings textarea { width: 100%; padding: 8px 9px; resize: vertical; border: 1px solid var(--line); border-radius: 3px; background: #fffdf6; color: var(--ink); font: 11px/1.5 "Cascadia Code", Consolas, monospace; }
+.site-settings textarea:focus-visible, .site-settings input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid #547c70; outline-offset: 2px; }
+.allow-only-label { display: flex; align-items: flex-start; gap: 7px; margin: 4px 0 1px; line-height: 1.45; cursor: pointer; }
+.allow-only-label span { display: grid; gap: 3px; }
+.allow-only-label small { color: #526d62; font-size: 9px; font-weight: 400; }
+.allow-only-label input { width: 14px; height: 14px; flex: 0 0 14px; margin: 0; accent-color: #34685b; }
+.save-button { min-height: 37px; margin-top: 3px; border: 0; border-radius: 3px; background: var(--mint); color: #214942; font-size: 11px; font-weight: 650; cursor: pointer; }
+.save-button:hover { background: #c8d9ce; }
+.save-status { min-height: 14px; margin: 0; color: var(--muted); font-size: 10px; }
+footer { margin-top: 12px; color: #526d62; font-size: 9px; line-height: 1.4; }

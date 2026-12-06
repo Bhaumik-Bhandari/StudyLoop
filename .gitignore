@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.vite-cache/
+/.agents/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+/_build-check-focus-features/
+/studyloop-focus-extension/
+/public/
+/outputs/

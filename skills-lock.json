@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "skills": {
+    "charles-app-audit": {
+      "source": "LemonFace0309/charles-skills",
+      "commit": "4df3e0b54b62cd25fa843158c45b9e249b746262",
+      "sourceType": "github",
+      "skillPath": "skills/drops/charles-app-audit/SKILL.md",
+      "computedHash": "4d9cb65ecc29ad2704fabc6b3de15adfb37b2bd8e0da8a97bb85054b23eb1746",
+      "installMode": "copy"
+    },
+    "charles-design-laws": {
+      "source": "LemonFace0309/charles-skills",
+      "commit": "4df3e0b54b62cd25fa843158c45b9e249b746262",
+      "sourceType": "github",
+      "skillPath": "skills/drops/charles-design-laws/SKILL.md",
+      "computedHash": "2f30b407c0c3ef27d42211af34c962428a40f9acc5591d1dc6a6666bca26e4db",
+      "installMode": "copy"
+    },
+    "charles-design-tips": {
+      "source": "LemonFace0309/charles-skills",
+      "commit": "4df3e0b54b62cd25fa843158c45b9e249b746262",
+      "sourceType": "github",
+      "skillPath": "skills/drops/charles-design-tips/SKILL.md",
+      "computedHash": "82e2e4ae46d1d0fd92ed79da06742f677922099288bda882272b4aa57838ac93",
+      "installMode": "copy"
+    },
+    "charles-polish": {
+      "source": "LemonFace0309/charles-skills",
+      "commit": "4df3e0b54b62cd25fa843158c45b9e249b746262",
+      "sourceType": "github",
+      "skillPath": "skills/design/charles-polish/SKILL.md",
+      "computedHash": "e9c46c856404a62c8520ba95c1cd55fa2a0273d786325d4b07825bfc8d240f15",
+      "installMode": "copy"
+    },
+    "charles-unslop": {
+      "source": "LemonFace0309/charles-skills",
+      "commit": "4df3e0b54b62cd25fa843158c45b9e249b746262",
+      "sourceType": "github",
+      "skillPath": "skills/design/charles-unslop/SKILL.md",
+      "computedHash": "21376b04d5d8c476bfedf761520b7201463eb2e528b364d513332f1a0efd8526",
+      "installMode": "copy"
+    },
+    "charles-ux-animation": {
+      "source": "LemonFace0309/charles-skills",
+      "commit": "4df3e0b54b62cd25fa843158c45b9e249b746262",
+      "sourceType": "github",
+      "skillPath": "skills/design/charles-ux-animation/SKILL.md",
+      "computedHash": "029ce91452d6baf72db55251a293b72e0474c11c4a9954cb2f8bc64e3f05bbbe",
+      "installMode": "copy"
+    }
+  }
+}

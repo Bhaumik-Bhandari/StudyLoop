@@ -1,0 +1,26 @@
+export function getStudyDataSnapshot(appState) {
+  return {
+    schemaVersion: 5,
+    profile: appState.profile,
+    subjects: appState.subjects,
+    tasks: appState.tasks,
+    generalTasks: appState.generalTasks,
+    sessions: appState.sessions,
+    marks: appState.marks,
+    timetable: appState.timetable,
+    timetablePeriod: appState.timetablePeriod,
+    scheduleConstraints: appState.scheduleConstraints,
+    attendanceSettings: appState.attendanceSettings,
+    attendanceRequirements: appState.attendanceRequirements,
+    attendanceAnchors: appState.attendanceAnchors,
+    attendanceRecords: appState.attendanceRecords,
+    calendarEvents: appState.calendarEvents,
+    dayCheckIns: appState.dayCheckIns,
+    activeSession: appState.activeSession,
+    selection: appState.selection,
+    dailyAvailableHours: appState.dailyAvailableHours,
+    planGeneratedAt: appState.planGeneratedAt,
+    planHorizonDays: appState.planHorizonDays,
+    preferences: appState.preferences,
+  };
+}

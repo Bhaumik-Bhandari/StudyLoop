@@ -1,0 +1,11 @@
+services:
+  mongodb:
+    image: mongo:8.0
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - studyloop-mongo-data:/data/db
+
+volumes:
+  studyloop-mongo-data:

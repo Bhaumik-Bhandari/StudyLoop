@@ -1,0 +1,17 @@
+:root { color-scheme: dark; font-family: "Aptos", "Segoe UI", sans-serif; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; --cream: #f5efdf; --banana: #f3d75f; --muted: #aec3b8; --persimmon: #de7956; }
+* { box-sizing: border-box; }
+body { min-width: 320px; min-height: 100vh; margin: 0; overflow: hidden; background: radial-gradient(ellipse at 78% 10%, rgb(204 102 70 / 25%), transparent 36%), radial-gradient(ellipse at 11% 94%, rgb(43 129 114 / 30%), transparent 32%), linear-gradient(145deg, #0d4541, #0b3938 55%, #0b3736); color: var(--cream); }
+.blocked-shell { width: min(720px, calc(100% - 40px)); min-height: 100vh; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; margin: auto; padding: 58px 0; position: relative; isolation: isolate; }
+.eyebrow { margin: 0; color: var(--banana); font-size: 12px; letter-spacing: .04em; }
+h1 { margin: 15px 0 16px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(40px, 7vw, 66px); font-weight: 400; letter-spacing: -.035em; line-height: 1.04; text-wrap: balance; }
+h1 em { color: #dbd8c3; font-style: normal; }
+.body-copy { max-width: 450px; margin: 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
+button { min-height: 49px; margin-top: 27px; padding: 0 18px; border: 0; border-radius: 4px; background: var(--banana); color: #243d35; font: inherit; font-size: 13px; font-weight: 650; cursor: pointer; }
+button:hover { background: #f7df79; }
+button:focus-visible { outline: 2px solid var(--cream); outline-offset: 3px; }
+.privacy-note { max-width: 420px; margin: 20px 0 0; color: #88a59a; font-size: 11px; line-height: 1.6; }
+.orbit { position: absolute; top: 50%; right: -110px; z-index: -1; width: 360px; height: 360px; display: grid; place-items: center; transform: translateY(-50%); pointer-events: none; }
+.orbit-ring { position: absolute; width: 345px; height: 345px; border: 1px solid rgb(247 225 137 / 14%); border-radius: 50%; box-shadow: 0 0 0 35px rgb(247 225 137 / 3%), 0 0 0 75px rgb(247 225 137 / 2%); }
+.orbit-sun { width: 125px; height: 125px; border-radius: 50%; background: radial-gradient(circle at 35% 32%, #fff3bb, #f4d558 65%, #e6bd4d); box-shadow: 0 0 75px rgb(243 215 95 / 24%); }
+@media (max-width: 650px) { .orbit { right: -190px; opacity: .5; } h1 { max-width: 500px; font-size: clamp(38px, 12vw, 56px); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }

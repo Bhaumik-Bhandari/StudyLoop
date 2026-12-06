@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "StudyLoop Focus",
+  "version": "0.2.2",
+  "description": "Temporarily block distracting sites during a StudyLoop focus session.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqhFdAP6Sjx8Ar1dL/nLXPunE9z08+dk+w1Apwgr79UMPMH9DoUMG5OVwwHWZLEB31jazaTkFQzxc4iQgoSznV/lpl2RejHF1qZB36W47OgWKKEP2p0PaiIvqhSpscWG0/wZyI5sZZFrrp6KfvQL49rcBH9UDlqKFRhZh87ien3dGjBPWRzdcs83wjmYJJ0LxJVdDbhTmNAISJJV13ok44rqqD5gpDSrNm18Qtu4bqFhbO2EbLvX0uvYrgg+gMo/WYGLH/8wiJxw9kgGo/Nb0CSyGGOQXTq/LfBsZHmXaDjVk1N0zxeSjA+Zq5omGjfWxv31braAlWNGo+lCW2sY//QIDAQAB",
+  "permissions": [
+    "storage",
+    "alarms",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "optional_host_permissions": ["*://*/*"],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "StudyLoop Focus",
+    "default_popup": "popup.html"
+  },
+  "externally_connectable": {
+    "matches": [
+      "http://localhost/*",
+      "http://127.0.0.1/*"
+    ]
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html", "blocked.css"],
+      "matches": ["http://*/*", "https://*/*"]
+    }
+  ]
+}

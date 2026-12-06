@@ -1,0 +1,23 @@
+{
+  "name": "studyloop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix packages/shared && npm install --prefix apps/api && npm install --prefix apps/web",
+    "dev": "concurrently -k -n api,web -c cyan,green \"npm --prefix apps/api run dev\" \"npm --prefix apps/web run dev\"",
+    "start": "npm run build && npm --prefix apps/api start",
+    "db:start": "docker compose up -d mongodb",
+    "db:stop": "docker compose stop mongodb",
+    "package:extension": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package-extension.ps1",
+    "build": "npm --prefix packages/shared run build && npm --prefix apps/api run build && npm --prefix apps/web run build",
+    "lint": "oxlint apps/web/src apps/api/src packages/shared/src && npm run lint:extension",
+    "lint:extension": "node --check apps/extension/service-worker.js && node --check apps/extension/popup.js && node --check apps/extension/blocked.js && node --check apps/extension/messageRules.js && node --test apps/extension/messageRules.test.js",
+    "format": "prettier --write package.json apps packages README.md DECISIONS.md",
+    "build:vercel": "npm run build && node scripts/prepare-vercel-public.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "oxlint": "^1.90.0",
+    "prettier": "^3.6.2"
+  }
+}

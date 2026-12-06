@@ -12,3 +12,4 @@ coverage/
 /studyloop-focus-extension/
 /public/
 /outputs/
+.vercel
